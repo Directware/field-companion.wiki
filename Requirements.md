@@ -1,1 +1,2 @@
-requirements
+* Der Benutzer soll seine Stunden, Abgaben, Videos, Rückbesuche und LDZ Stunden tagesgenau eintragen und ggf. bearbeiten können. 
+* Der Benutzer soll seine Stundenziele für Monat und Jahr definieren können.
